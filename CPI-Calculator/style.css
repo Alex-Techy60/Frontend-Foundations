@@ -1,0 +1,173 @@
+/* ---------- GENERAL ---------- */
+
+body {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    transition: background 0.5s, color 0.5s;
+}
+
+.dark {
+    background: #0e0e0e;
+    color: #fff;
+}
+
+.light {
+    background: #e6e6e6;
+    color: #000;
+}
+
+/* ---------- THEME TOGGLE ---------- */
+
+.theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.theme-toggle label {
+    cursor: pointer;
+    font-size: 22px;
+}
+
+/* ---------- GLASS CONTAINER ---------- */
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: auto;
+    margin-top: 70px;
+    padding: 25px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.15);
+    transition: background 0.5s;
+}
+
+/* Light mode glass tweak */
+.light .container {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+/* ---------- INPUTS ---------- */
+
+.input-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input, select {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.1);
+    color: inherit;
+    backdrop-filter: blur(8px);
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    outline: none;
+    transform: scale(1.02);
+}
+
+/* ---------- TABLE ---------- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+/* ---------- BUTTONS ---------- */
+
+button {
+    padding: 12px 18px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.glow-btn {
+    width: 100%;
+    margin-top: 10px;
+    background: #00eaff;
+    box-shadow: 0 0 12px #00eaff;
+}
+
+.glow-btn:hover {
+    background: #00bcd4;
+}
+
+/* ---------- RESULTS ---------- */
+
+.result {
+    text-align: center;
+    font-size: 22px;
+}
+
+#spi, #cpi {
+    margin: 5px 0;
+    font-weight: bold;
+    color: #00eaff;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.6s, transform 0.6s;
+}
+
+/* ---------- ANIMATIONS ---------- */
+
+.fade-in { 
+    animation: fadeIn 1s ease forwards;
+}
+
+.slide-in {
+    animation: slideIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Style the dropdown box itself */
+select {
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+/* Style the dropdown items */
+select option {
+    background: #1f1f1f;  /* dark background */
+    color: white;         /* visible text */
+}
+
+/* Light mode fix */
+.light select {
+    background: rgba(0,0,0,0.05);
+    color: black;
+}
+
+.light select option {
+    background: #ffffff;
+    color: black;
+}
