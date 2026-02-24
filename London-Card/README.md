@@ -1,0 +1,1 @@
+This is just a card designed using html and css

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI-calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Body Mass Index Calculator</h1>
+    <div class="container">
+        <form>
+            <p>
+                <label for="height">Height in cm</label>
+                <input type="text" id="height" placeholder="e.g. 170">
+            </p>
+            <p>
+                <label for="weight">Weight in kg</label>
+                <input type="text" id="weight" placeholder="e.g. 65">
+            </p>
+            <button type="submit">Calculate</button>
+
+            <div id="results"></div>
+
+            <div id="weight-guide">
+                <h3>BMI Weight Guide</h3>
+                <p>Underweight: less than 18.6</p>
+                <p>Normal range: between 18.6 and 24.9</p>
+                <p>Overweight: greater than 24.9</p>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
